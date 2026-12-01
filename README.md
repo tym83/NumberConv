@@ -33,3 +33,7 @@ Objectives
 Your program should behave almost the same way as in the previous stage: the two-level menu and the commands stay the same.
 
 When your program gets a fractional number, it should output its representation in the target base rounded to 5 characters (digits or letters) in the fractional part. If there is no fractional part in the initial number, it should be omitted in the resulting number, too.
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
